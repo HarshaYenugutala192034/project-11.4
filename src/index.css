@@ -1,0 +1,27 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+font-family: "Segoe UI", sans-serif;
+
+background: linear-gradient(135deg,#003319,#006616);
+
+color:white;
+
+min-height:100vh;
+
+}
+
+a{
+text-decoration:none;
+color:#ffd700;
+font-weight:500;
+}
+
+a:hover{
+color:white;
+}

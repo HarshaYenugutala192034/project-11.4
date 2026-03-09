@@ -1,0 +1,221 @@
+/* NAVBAR */
+
+.navbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:15px 40px;
+
+background:#002b14;
+
+box-shadow:0 6px 15px rgba(0,0,0,0.4);
+
+}
+
+.logo{
+
+color:#ffd700;
+font-size:24px;
+letter-spacing:1px;
+
+}
+
+.nav-links{
+
+display:flex;
+align-items:center;
+gap:20px;
+
+}
+
+.nav-links a{
+
+color:#ffd700;
+font-weight:500;
+
+transition:0.3s;
+
+}
+
+.nav-links a:hover{
+
+color:white;
+transform:scale(1.1);
+
+}
+
+/* LOGOUT BUTTON */
+
+.logout-btn{
+
+padding:6px 14px;
+
+background:#ffd700;
+color:#003315;
+
+border:none;
+border-radius:5px;
+
+cursor:pointer;
+
+font-weight:bold;
+
+transition:0.3s;
+
+}
+
+.logout-btn:hover{
+
+background:white;
+
+}
+
+/* PAGE CONTAINER */
+
+.container{
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+margin-top:70px;
+
+}
+
+/* CARD */
+
+.card{
+
+background:rgba(255,255,255,0.08);
+
+padding:40px;
+
+border-radius:15px;
+
+width:350px;
+
+text-align:center;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+
+backdrop-filter:blur(10px);
+
+animation:fade 1s ease;
+
+}
+
+/* DASHBOARD */
+
+.dashboard{
+
+text-align:center;
+
+}
+
+.dashboard h1{
+
+margin-bottom:30px;
+
+color:#ffd700;
+
+}
+
+/* GRID */
+
+.dashboard-grid{
+
+display:grid;
+
+grid-template-columns:repeat(2,200px);
+
+gap:20px;
+
+justify-content:center;
+
+}
+
+/* BOXES */
+
+.box{
+
+background:rgba(255,255,255,0.1);
+
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+
+transition:0.3s;
+
+}
+
+.box:hover{
+
+transform:translateY(-5px);
+
+background:rgba(255,255,255,0.15);
+
+}
+
+.box h3{
+
+color:#ffd700;
+
+}
+
+/* INPUT */
+
+input{
+
+width:100%;
+padding:10px;
+margin:10px 0;
+
+border:none;
+border-radius:6px;
+
+}
+
+/* BUTTON */
+
+button{
+
+width:100%;
+padding:10px;
+
+background:#ffd700;
+color:#00331c;
+
+border:none;
+border-radius:6px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+}
+
+button:hover{
+
+background:white;
+
+}
+
+/* ANIMATION */
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(10px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
